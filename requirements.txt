@@ -1,0 +1,5 @@
+notion-client
+google-generativeai
+python-dotenv
+python-telegram-bot
+flask
